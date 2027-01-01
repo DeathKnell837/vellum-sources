@@ -1,0 +1,212 @@
+{
+  "name": "Vellum Sources",
+  "version": 1,
+  "about": "Free and official websites for manga, manhwa, anime and movies, with no subscription required. Websites only, no YouTube channels.",
+  "sources": [
+    {
+      "id": "vs-mangaplus-creators",
+      "name": "MANGA Plus Creators",
+      "kind": "manga",
+      "type": "site",
+      "url": "https://mangaplus-creators.jp/",
+      "note": "Creator-published manga on Shueisha's official platform, free to read."
+    },
+    {
+      "id": "vs-mangaplus",
+      "name": "MANGA Plus",
+      "kind": "manga",
+      "type": "site",
+      "url": "https://mangaplus.shueisha.co.jp/updates",
+      "note": "Official manga releases from Shueisha. First and newest chapters are free to read."
+    },
+    {
+      "id": "vs-namicomi",
+      "name": "NamiComi",
+      "kind": "manga",
+      "type": "site",
+      "url": "https://namicomi.com/en",
+      "searchUrl": "https://namicomi.com/en/title/search?q={q}",
+      "note": "Independent manga and comics platform with free creator series."
+    },
+    {
+      "id": "vs-globalcomix",
+      "name": "GlobalComix",
+      "kind": "manga",
+      "type": "site",
+      "url": "https://globalcomix.com/",
+      "note": "Official comics and manga catalog with free chapters and public releases."
+    },
+    {
+      "id": "vs-peppercarrot",
+      "name": "Pepper&Carrot",
+      "kind": "manga",
+      "type": "peppercarrot",
+      "url": "https://www.peppercarrot.com/en/",
+      "note": "Open-licensed fantasy webcomic by David Revoy. Reads right in the app.",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "vs-archive-comics",
+      "name": "Open Comics Archive",
+      "kind": "manga",
+      "type": "archive",
+      "url": "https://archive.org/details/comics",
+      "query": "collection:(comics) AND mediatype:texts",
+      "note": "Public domain and Creative Commons comics from Internet Archive, read in the app."
+    },
+    {
+      "id": "vs-webtoon-canvas",
+      "name": "WEBTOON CANVAS",
+      "kind": "manhwa",
+      "type": "site",
+      "url": "https://www.webtoons.com/en/canvas",
+      "searchUrl": "https://www.webtoons.com/en/search?keyword={q}",
+      "note": "Free creator-published webtoons and vertical-scroll manhwa."
+    },
+    {
+      "id": "vs-webtoon-originals",
+      "name": "WEBTOON Originals",
+      "kind": "manhwa",
+      "type": "site",
+      "url": "https://www.webtoons.com/en/originals",
+      "searchUrl": "https://www.webtoons.com/en/search?keyword={q}",
+      "note": "Official webtoons and manhwa series. Free episodes with ads."
+    },
+    {
+      "id": "vs-tapas-free",
+      "name": "Tapas Free Comics",
+      "kind": "manhwa",
+      "type": "site",
+      "url": "https://tapas.io/comics?b=FREE",
+      "searchUrl": "https://tapas.io/search?q={q}",
+      "note": "Free-to-read section of Tapas webcomics and manhwa."
+    },
+    {
+      "id": "vs-voyceme",
+      "name": "VoyceMe",
+      "kind": "manhwa",
+      "type": "site",
+      "url": "https://www.voyce.me/",
+      "note": "Action and fantasy creator webtoons and comics, free to read."
+    },
+    {
+      "id": "vs-comicfury",
+      "name": "ComicFury",
+      "kind": "manhwa",
+      "type": "site",
+      "url": "https://comicfury.com/",
+      "note": "Thousands of free creator-hosted webcomics with no paywall."
+    },
+    {
+      "id": "vs-bilibili-anime",
+      "name": "Bilibili Anime",
+      "kind": "anime",
+      "type": "site",
+      "url": "https://www.bilibili.tv/en/anime",
+      "searchUrl": "https://www.bilibili.tv/en/search-result?q={q}",
+      "note": "Official licensed anime streaming with free ad-supported episodes."
+    },
+    {
+      "id": "vs-wetv-anime",
+      "name": "WeTV Animation",
+      "kind": "anime",
+      "type": "site",
+      "url": "https://wetv.vip/en",
+      "note": "Official animation and donghua streaming with free episodes."
+    },
+    {
+      "id": "vs-youku-anime",
+      "name": "Youku Animation",
+      "kind": "anime",
+      "type": "site",
+      "url": "https://www.youku.tv/",
+      "note": "Official animated series and shows with free ad-supported episodes."
+    },
+    {
+      "id": "vs-plex-anime",
+      "name": "Plex Free Anime",
+      "kind": "anime",
+      "type": "site",
+      "url": "https://watch.plex.tv/category/anime",
+      "searchUrl": "https://watch.plex.tv/search?q={q}",
+      "note": "Free ad-supported anime on Plex with no subscription needed."
+    },
+    {
+      "id": "vs-archive-animation",
+      "name": "Open Animation Archive",
+      "kind": "anime",
+      "type": "archive",
+      "url": "https://archive.org/details/animationandcartoons",
+      "query": "collection:(animationandcartoons) AND mediatype:movies",
+      "note": "Public domain and Creative Commons animation, plays in the app."
+    },
+    {
+      "id": "vs-plex-movies",
+      "name": "Plex Free Movies",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://watch.plex.tv/",
+      "searchUrl": "https://watch.plex.tv/search?q={q}",
+      "note": "Free ad-supported movies on Plex with no sign-up required."
+    },
+    {
+      "id": "vs-viddsee",
+      "name": "Viddsee",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://www.viddsee.com/",
+      "note": "Free independent short films and stories."
+    },
+    {
+      "id": "vs-shortoftheweek",
+      "name": "Short of the Week",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://www.shortoftheweek.com/",
+      "note": "Curated free short films from filmmakers around the world."
+    },
+    {
+      "id": "vs-nfb",
+      "name": "NFB",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://www.nfb.ca/",
+      "note": "Free documentaries, animations and feature films."
+    },
+    {
+      "id": "vs-documentaryheaven",
+      "name": "Documentary Heaven",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://documentaryheaven.com/",
+      "note": "Free full-length documentaries organized by topic."
+    },
+    {
+      "id": "vs-openculture-movies",
+      "name": "Open Culture Free Movies",
+      "kind": "movie",
+      "type": "site",
+      "url": "https://www.openculture.com/freemoviesonline",
+      "note": "Directory of free classic, indie, and public domain movies."
+    },
+    {
+      "id": "vs-blender-movies",
+      "name": "Blender Open Movies",
+      "kind": "movie",
+      "type": "commons",
+      "url": "https://studio.blender.org/films/",
+      "query": "Blender movies",
+      "licence": "CC BY",
+      "note": "17 open-licensed short films by Blender Studio, plays in the app."
+    },
+    {
+      "id": "vs-archive-classic-films",
+      "name": "Classic Feature Films",
+      "kind": "movie",
+      "type": "archive",
+      "url": "https://archive.org/details/feature_films",
+      "query": "collection:(feature_films) AND year:[1929 TO 1965]",
+      "note": "Public domain and Creative Commons feature films, plays in the app."
+    }
+  ]
+}
